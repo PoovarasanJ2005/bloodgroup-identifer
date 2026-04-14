@@ -6,6 +6,7 @@ venv/
 env/
 
 # Datasets and large ML files
+ml-model/saved_model/
 
 # Environment files
 .env
